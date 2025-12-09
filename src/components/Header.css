@@ -1,0 +1,51 @@
+.header {
+  background-color: #ffcb05;
+  padding: 1rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.header__nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #2a75bb;
+}
+
+.header__menu {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.header__menu a {
+  text-decoration: none;
+  color: #2a75bb;
+  font-weight: 600;
+}
+
+.header__nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.searchbar {
+  display: flex;
+  gap: 8px;
+}
+
+.searchbar__input {
+  padding: 5px 10px;
+}
+
+.searchbar__btn {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
